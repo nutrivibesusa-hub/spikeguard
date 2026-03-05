@@ -1,0 +1,22 @@
+{
+  "name": "SugarSense",
+  "short_name": "SugarSense",
+  "description": "Blood Sugar & Glucose Tracker",
+  "theme_color": "#0a0d14",
+  "background_color": "#0a0d14",
+  "display": "standalone",
+  "orientation": "portrait",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/sugarsense/192/192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://picsum.photos/seed/sugarsense/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

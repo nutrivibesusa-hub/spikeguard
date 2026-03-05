@@ -1,0 +1,7 @@
+{
+  "name": "SpikeGuard",
+  "description": "Predict how every food affects your blood sugar before you eat it. AI-powered glucose spike predictions, food scanning, and metabolic insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
